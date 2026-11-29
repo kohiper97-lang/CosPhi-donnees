@@ -135,3 +135,5 @@ horodatage,modele,symbole,cote,quantite,prix,montant_usd,frais_usd,lieu,statut,i
 2026-11-28T13:18:48+00:00,crypto_v2_achat_vente,SOL,vente,0.143843741,70.7,10.1698,0.0315,simulateur,execute,sim-1367f074ba91
 2026-11-28T13:18:48+00:00,crypto_v2_achat_vente,ETH,achat,0.184326076,1644.88,303.1943,0.9399,simulateur,execute,sim-b72a040c8a51
 2026-11-28T13:18:48+00:00,crypto_v2_achat_vente,XRP,achat,10.124400305,0.9383,9.4997,0.0294,simulateur,execute,sim-0e70265593ef
+2026-11-29T13:36:24+00:00,crypto_v2_achat_seul,XRP,vente,213.165000904,0.9418,200.7588,0.6224,simulateur,execute,sim-e4f473246edf
+2026-11-29T13:36:24+00:00,crypto_v2_achat_vente,XRP,vente,165.52090151,0.9418,155.8876,0.4833,simulateur,execute,sim-9f2bb623ad68
