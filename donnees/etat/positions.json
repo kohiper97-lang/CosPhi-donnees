@@ -9,7 +9,7 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-11-29"
+    "dernier_passage": "2026-11-30"
   },
   "classement_v5": {
     "cash_usd": 1000.0,
@@ -17,7 +17,7 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-11-29"
+    "dernier_passage": "2026-11-30"
   },
   "crypto_v2_achat_seul": {
     "cash_usd": 1009.9840921492521,
@@ -25,10 +25,10 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-11-29"
+    "dernier_passage": "2026-11-30"
   },
   "crypto_v2_achat_vente": {
-    "cash_usd": 2017.9333247642005,
+    "cash_usd": 2483.0452500882416,
     "positions": {
       "ADA": {
         "quantite": -1065.9455174086638,
@@ -55,13 +55,17 @@
         "lieu": "simulateur"
       },
       "ETH": {
-        "quantite": 0.09441920497935552,
+        "quantite": -0.09534756784177897,
+        "lieu": "simulateur"
+      },
+      "XRP": {
+        "quantite": -167.89605782912807,
         "lieu": "simulateur"
       }
     },
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-11-29"
+    "dernier_passage": "2026-11-30"
   }
 }
