@@ -9,7 +9,7 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-01"
+    "dernier_passage": "2026-12-03"
   },
   "classement_v5": {
     "cash_usd": 1000.0,
@@ -17,7 +17,7 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-01"
+    "dernier_passage": "2026-12-03"
   },
   "crypto_v2_achat_seul": {
     "cash_usd": 1009.9840921492521,
@@ -25,10 +25,10 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-01"
+    "dernier_passage": "2026-12-03"
   },
   "crypto_v2_achat_vente": {
-    "cash_usd": 2443.914616182796,
+    "cash_usd": 2450.2525858452123,
     "positions": {
       "ADA": {
         "quantite": -1031.8276603688037,
@@ -47,7 +47,7 @@
         "lieu": "simulateur"
       },
       "LTC": {
-        "quantite": -3.5490919078254644,
+        "quantite": -3.7017006083933905,
         "lieu": "simulateur"
       },
       "SOL": {
@@ -66,6 +66,6 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-01"
+    "dernier_passage": "2026-12-03"
   }
 }
