@@ -1,11 +1,11 @@
 {
   "regle_50j": {
     "debut": "2018-03-01",
-    "fin": "2026-12-02",
+    "fin": "2026-12-03",
     "final_usd": 23328.77,
-    "garder_final_usd": 8978.82,
+    "garder_final_usd": 8538.87,
     "pire_baisse_pct": -55.06,
-    "croissance_annuelle_pct": 43.29,
+    "croissance_annuelle_pct": 43.28,
     "frais_par_ordre": 0.0031
   }
 }
