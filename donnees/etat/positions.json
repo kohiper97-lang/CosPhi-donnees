@@ -9,7 +9,7 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-05"
+    "dernier_passage": "2026-12-06"
   },
   "classement_v5": {
     "cash_usd": 1000.0,
@@ -17,60 +17,60 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-05"
+    "dernier_passage": "2026-12-06"
   },
   "crypto_v2_achat_seul": {
-    "cash_usd": 593.1622527250845,
+    "cash_usd": 830.4072546427562,
     "positions": {
       "XLM": {
-        "quantite": 1921.761220101793,
-        "lieu": "simulateur"
-      },
-      "DOT": {
-        "quantite": 414.1033591432734,
+        "quantite": 1754.9514382662871,
         "lieu": "simulateur"
       }
     },
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-05"
+    "dernier_passage": "2026-12-06"
   },
   "crypto_v2_achat_vente": {
-    "cash_usd": 2904.961176508119,
+    "cash_usd": 2854.58261466508,
     "positions": {
       "ADA": {
-        "quantite": -1674.832904367187,
+        "quantite": -1413.2232403889166,
         "lieu": "simulateur"
       },
       "AVAX": {
-        "quantite": -37.590333081529295,
+        "quantite": -31.90171497070959,
         "lieu": "simulateur"
       },
       "DOT": {
-        "quantite": -405.3936548855304,
+        "quantite": -338.69088284842525,
         "lieu": "simulateur"
       },
       "LTC": {
-        "quantite": -6.08982297408182,
+        "quantite": -5.37458883652876,
         "lieu": "simulateur"
       },
       "SOL": {
-        "quantite": -3.5845017949553,
+        "quantite": -2.9556233691193925,
         "lieu": "simulateur"
       },
       "ETH": {
-        "quantite": -0.15119665350786382,
+        "quantite": -0.12610130718931797,
         "lieu": "simulateur"
       },
       "XRP": {
-        "quantite": -271.6262503998928,
+        "quantite": -232.16713743642055,
+        "lieu": "simulateur"
+      },
+      "DOGE": {
+        "quantite": -3734.102411320505,
         "lieu": "simulateur"
       }
     },
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-05"
+    "dernier_passage": "2026-12-06"
   }
 }

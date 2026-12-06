@@ -48,8 +48,8 @@
     "mise_en_service": "2026-11-08",
     "suivi": {
       "mise_en_service": "2026-11-08",
-      "derniere_date": "2026-12-05",
-      "jours": 26,
+      "derniere_date": "2026-12-06",
+      "jours": 27,
       "capital_depart_usd": 1000.0,
       "theorique_final_usd": 1000.0,
       "gain_usd": 0.0,
@@ -108,8 +108,8 @@
         "mise_en_service": "2026-11-08",
         "suivi": {
           "mise_en_service": "2026-11-08",
-          "derniere_date": "2026-12-05",
-          "jours": 26,
+          "derniere_date": "2026-12-06",
+          "jours": 27,
           "capital_depart_usd": 1000.0,
           "theorique_final_usd": 1000.0,
           "gain_usd": 0.0,
@@ -168,8 +168,8 @@
         "mise_en_service": "2026-11-08",
         "suivi": {
           "mise_en_service": "2026-11-08",
-          "derniere_date": "2026-12-05",
-          "jours": 26,
+          "derniere_date": "2026-12-06",
+          "jours": 27,
           "capital_depart_usd": 1000.0,
           "theorique_final_usd": 1000.0,
           "gain_usd": 0.0,
@@ -220,14 +220,14 @@
     "mise_en_service": "2026-11-08",
     "suivi": {
       "mise_en_service": "2026-11-08",
-      "derniere_date": "2026-12-05",
-      "jours": 26,
+      "derniere_date": "2026-12-06",
+      "jours": 27,
       "capital_depart_usd": 1000.0,
-      "theorique_final_usd": 989.05,
-      "gain_usd": -10.95,
-      "gain_pct": -1.1,
+      "theorique_final_usd": 1038.19,
+      "gain_usd": 38.19,
+      "gain_pct": 3.82,
       "plus_forte_baisse_usd": -27.27,
-      "meilleur_jour_usd": 14.68,
+      "meilleur_jour_usd": 49.15,
       "pire_jour_usd": -20.31,
       "source": "simulateur_interne"
     },
@@ -269,14 +269,14 @@
         "mise_en_service": "2026-11-08",
         "suivi": {
           "mise_en_service": "2026-11-08",
-          "derniere_date": "2026-12-05",
-          "jours": 26,
+          "derniere_date": "2026-12-06",
+          "jours": 27,
           "capital_depart_usd": 1000.0,
-          "theorique_final_usd": 989.05,
-          "gain_usd": -10.95,
-          "gain_pct": -1.1,
+          "theorique_final_usd": 1038.19,
+          "gain_usd": 38.19,
+          "gain_pct": 3.82,
           "plus_forte_baisse_usd": -27.27,
-          "meilleur_jour_usd": 14.68,
+          "meilleur_jour_usd": 49.15,
           "pire_jour_usd": -20.31,
           "source": "simulateur_interne"
         }
@@ -321,15 +321,15 @@
         "mise_en_service": "2026-11-08",
         "suivi": {
           "mise_en_service": "2026-11-08",
-          "derniere_date": "2026-12-05",
-          "jours": 26,
+          "derniere_date": "2026-12-06",
+          "jours": 27,
           "capital_depart_usd": 1000.0,
-          "theorique_final_usd": 1548.51,
-          "gain_usd": 548.51,
-          "gain_pct": 54.85,
-          "plus_forte_baisse_usd": -98.55,
+          "theorique_final_usd": 1426.66,
+          "gain_usd": 426.66,
+          "gain_pct": 42.67,
+          "plus_forte_baisse_usd": -121.85,
           "meilleur_jour_usd": 246.15,
-          "pire_jour_usd": -76.79,
+          "pire_jour_usd": -121.85,
           "source": "simulateur_interne"
         }
       }
@@ -400,8 +400,8 @@
     "heure_decision_utc": "00:15",
     "suivi": {
       "mise_en_service": "2026-10-27",
-      "derniere_date": "2026-12-04",
-      "jours": 38,
+      "derniere_date": "2026-12-05",
+      "jours": 39,
       "capital_depart_usd": 1000.0,
       "theorique_final_usd": 979.93,
       "gain_usd": -20.07,
@@ -411,7 +411,7 @@
       "pire_jour_usd": -10.17,
       "reel_final_usd": 982.33,
       "gain_reel_usd": -17.67,
-      "reel_derniere_date": "2026-12-04"
+      "reel_derniere_date": "2026-12-05"
     },
     "options": [
       {
@@ -466,8 +466,8 @@
         "mise_en_service": "2026-10-27",
         "suivi": {
           "mise_en_service": "2026-10-27",
-          "derniere_date": "2026-12-04",
-          "jours": 38,
+          "derniere_date": "2026-12-05",
+          "jours": 39,
           "capital_depart_usd": 1000.0,
           "theorique_final_usd": 979.93,
           "gain_usd": -20.07,
@@ -477,7 +477,7 @@
           "pire_jour_usd": -10.17,
           "reel_final_usd": 982.33,
           "gain_reel_usd": -17.67,
-          "reel_derniere_date": "2026-12-04"
+          "reel_derniere_date": "2026-12-05"
         }
       }
     ]
