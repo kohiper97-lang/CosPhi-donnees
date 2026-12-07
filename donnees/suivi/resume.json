@@ -1,8 +1,8 @@
 {
   "classement_v4": {
     "mise_en_service": "2026-11-08",
-    "derniere_date": "2026-12-06",
-    "jours": 27,
+    "derniere_date": "2026-12-07",
+    "jours": 28,
     "capital_depart_usd": 1000.0,
     "theorique_final_usd": 1000.0,
     "gain_usd": 0.0,
@@ -14,8 +14,8 @@
   },
   "classement_v5": {
     "mise_en_service": "2026-11-08",
-    "derniere_date": "2026-12-06",
-    "jours": 27,
+    "derniere_date": "2026-12-07",
+    "jours": 28,
     "capital_depart_usd": 1000.0,
     "theorique_final_usd": 1000.0,
     "gain_usd": 0.0,
@@ -27,12 +27,12 @@
   },
   "crypto_v2_achat_seul": {
     "mise_en_service": "2026-11-08",
-    "derniere_date": "2026-12-06",
-    "jours": 27,
+    "derniere_date": "2026-12-07",
+    "jours": 28,
     "capital_depart_usd": 1000.0,
-    "theorique_final_usd": 1038.19,
-    "gain_usd": 38.19,
-    "gain_pct": 3.82,
+    "theorique_final_usd": 1047.82,
+    "gain_usd": 47.82,
+    "gain_pct": 4.78,
     "plus_forte_baisse_usd": -27.27,
     "meilleur_jour_usd": 49.15,
     "pire_jour_usd": -20.31,
@@ -40,21 +40,21 @@
   },
   "crypto_v2_achat_vente": {
     "mise_en_service": "2026-11-08",
-    "derniere_date": "2026-12-06",
-    "jours": 27,
+    "derniere_date": "2026-12-07",
+    "jours": 28,
     "capital_depart_usd": 1000.0,
-    "theorique_final_usd": 1426.66,
-    "gain_usd": 426.66,
-    "gain_pct": 42.67,
-    "plus_forte_baisse_usd": -121.85,
+    "theorique_final_usd": 1385.39,
+    "gain_usd": 385.39,
+    "gain_pct": 38.54,
+    "plus_forte_baisse_usd": -163.12,
     "meilleur_jour_usd": 246.15,
     "pire_jour_usd": -121.85,
     "source": "simulateur_interne"
   },
   "regle_50j": {
     "mise_en_service": "2026-10-27",
-    "derniere_date": "2026-12-05",
-    "jours": 39,
+    "derniere_date": "2026-12-06",
+    "jours": 40,
     "capital_depart_usd": 1000.0,
     "theorique_final_usd": 979.93,
     "gain_usd": -20.07,
@@ -64,6 +64,6 @@
     "pire_jour_usd": -10.17,
     "reel_final_usd": 982.33,
     "gain_reel_usd": -17.67,
-    "reel_derniere_date": "2026-12-05"
+    "reel_derniere_date": "2026-12-06"
   }
 }

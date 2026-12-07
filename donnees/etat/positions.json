@@ -9,7 +9,7 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-06"
+    "dernier_passage": "2026-12-07"
   },
   "classement_v5": {
     "cash_usd": 1000.0,
@@ -17,30 +17,30 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-06"
+    "dernier_passage": "2026-12-07"
   },
   "crypto_v2_achat_seul": {
-    "cash_usd": 830.4072546427562,
+    "cash_usd": 838.2521953346989,
     "positions": {
       "XLM": {
-        "quantite": 1754.9514382662871,
+        "quantite": 1691.4378334849869,
         "lieu": "simulateur"
       }
     },
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-06"
+    "dernier_passage": "2026-12-07"
   },
   "crypto_v2_achat_vente": {
-    "cash_usd": 2854.58261466508,
+    "cash_usd": 2774.9604997478004,
     "positions": {
       "ADA": {
-        "quantite": -1413.2232403889166,
+        "quantite": -1326.223192327966,
         "lieu": "simulateur"
       },
       "AVAX": {
-        "quantite": -31.90171497070959,
+        "quantite": -30.499163394617423,
         "lieu": "simulateur"
       },
       "DOT": {
@@ -48,29 +48,29 @@
         "lieu": "simulateur"
       },
       "LTC": {
-        "quantite": -5.37458883652876,
+        "quantite": -4.928991147354364,
         "lieu": "simulateur"
       },
       "SOL": {
-        "quantite": -2.9556233691193925,
+        "quantite": -2.8209242494793543,
         "lieu": "simulateur"
       },
       "ETH": {
-        "quantite": -0.12610130718931797,
+        "quantite": -0.11780552345709762,
         "lieu": "simulateur"
       },
       "XRP": {
-        "quantite": -232.16713743642055,
+        "quantite": -217.26636843707018,
         "lieu": "simulateur"
       },
       "DOGE": {
-        "quantite": -3734.102411320505,
+        "quantite": -3491.3273315467113,
         "lieu": "simulateur"
       }
     },
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-06"
+    "dernier_passage": "2026-12-07"
   }
 }
