@@ -36,7 +36,7 @@
       "statut": "non_valide",
       "resultats": {},
       "pire_baisse_pct": null,
-      "notes": "Classement par l'IA v4 de Houssam (paquet ia_signaux 1.0.0). MATIC n'est plus cotée sur Binance : elle n'est jamais choisie. Modèle de recherche de Houssam, encore en test en argent fictif (verdicts annoncés en avril 2027). Résultats passés : aucune garantie.",
+      "notes": "Classement par l'IA v4 de Houssam (paquet ia_signaux 1.1.0). MATIC n'est plus cotée sur Binance : elle n'est jamais choisie. Modèle de recherche de Houssam, encore en test en argent fictif (verdicts annoncés en avril 2027). Résultats passés : aucune garantie.",
       "auteur": "Houssam"
     },
     "actif": true,
@@ -48,8 +48,8 @@
     "mise_en_service": "2026-11-08",
     "suivi": {
       "mise_en_service": "2026-11-08",
-      "derniere_date": "2026-12-07",
-      "jours": 28,
+      "derniere_date": "2026-12-08",
+      "jours": 29,
       "capital_depart_usd": 1000.0,
       "theorique_final_usd": 1000.0,
       "gain_usd": 0.0,
@@ -95,7 +95,7 @@
           "statut": "non_valide",
           "resultats": {},
           "pire_baisse_pct": null,
-          "notes": "Classement par l'IA v4 de Houssam (paquet ia_signaux 1.0.0). MATIC n'est plus cotée sur Binance : elle n'est jamais choisie. Modèle de recherche de Houssam, encore en test en argent fictif (verdicts annoncés en avril 2027). Résultats passés : aucune garantie.",
+          "notes": "Classement par l'IA v4 de Houssam (paquet ia_signaux 1.1.0). MATIC n'est plus cotée sur Binance : elle n'est jamais choisie. Modèle de recherche de Houssam, encore en test en argent fictif (verdicts annoncés en avril 2027). Résultats passés : aucune garantie.",
           "auteur": "Houssam"
         },
         "statut": "disponible",
@@ -108,8 +108,8 @@
         "mise_en_service": "2026-11-08",
         "suivi": {
           "mise_en_service": "2026-11-08",
-          "derniere_date": "2026-12-07",
-          "jours": 28,
+          "derniere_date": "2026-12-08",
+          "jours": 29,
           "capital_depart_usd": 1000.0,
           "theorique_final_usd": 1000.0,
           "gain_usd": 0.0,
@@ -155,7 +155,7 @@
           "statut": "non_valide",
           "resultats": {},
           "pire_baisse_pct": null,
-          "notes": "Répartition par l'IA v5 de Houssam (paquet ia_signaux 1.0.0). Parts inférieures à 0,5 % ignorées. Modèle de recherche de Houssam, encore en test en argent fictif (verdicts annoncés en avril 2027). Résultats passés : aucune garantie.",
+          "notes": "Répartition par l'IA v5 de Houssam (paquet ia_signaux 1.1.0). Parts inférieures à 0,5 % ignorées. Modèle de recherche de Houssam, encore en test en argent fictif (verdicts annoncés en avril 2027). Résultats passés : aucune garantie.",
           "auteur": "Houssam"
         },
         "statut": "disponible",
@@ -168,8 +168,8 @@
         "mise_en_service": "2026-11-08",
         "suivi": {
           "mise_en_service": "2026-11-08",
-          "derniere_date": "2026-12-07",
-          "jours": 28,
+          "derniere_date": "2026-12-08",
+          "jours": 29,
           "capital_depart_usd": 1000.0,
           "theorique_final_usd": 1000.0,
           "gain_usd": 0.0,
@@ -208,7 +208,7 @@
       "statut": "non_valide",
       "resultats": {},
       "pire_baisse_pct": null,
-      "notes": "Robots crypto v2 « achat seulement » de Houssam (paquet ia_signaux 1.0.0). Modèle de recherche de Houssam, encore en test en argent fictif (verdicts annoncés en avril 2027). Résultats passés : aucune garantie.",
+      "notes": "Robots crypto v2 « achat seulement » de Houssam (paquet ia_signaux 1.1.0). Modèle de recherche de Houssam, encore en test en argent fictif (verdicts annoncés en avril 2027). Résultats passés : aucune garantie.",
       "auteur": "Houssam"
     },
     "actif": true,
@@ -220,12 +220,12 @@
     "mise_en_service": "2026-11-08",
     "suivi": {
       "mise_en_service": "2026-11-08",
-      "derniere_date": "2026-12-07",
-      "jours": 28,
+      "derniere_date": "2026-12-08",
+      "jours": 29,
       "capital_depart_usd": 1000.0,
-      "theorique_final_usd": 1047.82,
-      "gain_usd": 47.82,
-      "gain_pct": 4.78,
+      "theorique_final_usd": 1045.96,
+      "gain_usd": 45.96,
+      "gain_pct": 4.6,
       "plus_forte_baisse_usd": -27.27,
       "meilleur_jour_usd": 49.15,
       "pire_jour_usd": -20.31,
@@ -256,7 +256,7 @@
           "statut": "non_valide",
           "resultats": {},
           "pire_baisse_pct": null,
-          "notes": "Robots crypto v2 « achat seulement » de Houssam (paquet ia_signaux 1.0.0). Modèle de recherche de Houssam, encore en test en argent fictif (verdicts annoncés en avril 2027). Résultats passés : aucune garantie.",
+          "notes": "Robots crypto v2 « achat seulement » de Houssam (paquet ia_signaux 1.1.0). Modèle de recherche de Houssam, encore en test en argent fictif (verdicts annoncés en avril 2027). Résultats passés : aucune garantie.",
           "auteur": "Houssam"
         },
         "statut": "disponible",
@@ -269,12 +269,12 @@
         "mise_en_service": "2026-11-08",
         "suivi": {
           "mise_en_service": "2026-11-08",
-          "derniere_date": "2026-12-07",
-          "jours": 28,
+          "derniere_date": "2026-12-08",
+          "jours": 29,
           "capital_depart_usd": 1000.0,
-          "theorique_final_usd": 1047.82,
-          "gain_usd": 47.82,
-          "gain_pct": 4.78,
+          "theorique_final_usd": 1045.96,
+          "gain_usd": 45.96,
+          "gain_pct": 4.6,
           "plus_forte_baisse_usd": -27.27,
           "meilleur_jour_usd": 49.15,
           "pire_jour_usd": -20.31,
@@ -299,16 +299,16 @@
           "AVAX"
         ],
         "fiche": {
-          "idee": "3 robots entraînés par renforcement votent ACHETER, DEHORS ou VENDRE (pari à la baisse) pour 8 cryptos, une fois par jour ; la majorité décide.",
-          "test": "Test historique de l'auteur 2024–2026. Pas de test recalculé par CosPhi ; suivi en direct depuis la mise en service (paris à la baisse simulés sans frais d'emprunt).",
-          "resultat": "Selon l'auteur : a surtout gagné en pariant à la baisse sur des altcoins qui chutaient ; cela dépend beaucoup de la période.",
-          "reussite_pct": null,
-          "reussite_definition": "Non fourni par l'auteur.",
+          "idee": "3 robots entraînés par renforcement votent ACHETER, DEHORS ou VENDRE (pari à la baisse) pour 8 cryptos, une fois par jour ; la somme des votes décide (un seul robot peut suffire si les deux autres votent DEHORS).",
+          "test": "Test historique de l'auteur 2024–2026, recalculé par l'auteur le 07/12/2026 après correction du calcul des paris à la baisse (Sharpe corrigé : DOT 0,74, LTC 0,69, XRP 0,39, AVAX 0,24, DOGE 0,20, ETH 0,03, SOL −0,02, ADA −0,16). Test Monte Carlo de l'auteur contre 10 000 robots tirés au hasard. Pas de test recalculé par CosPhi ; suivi en direct depuis la mise en service (paris à la baisse simulés sans frais d'emprunt).",
+          "resultat": "Selon l'auteur : 2 cryptos sur 8 font mieux que le hasard (LTC, DOT), 2 incertaines (XRP, AVAX), 4 comme le hasard (ETH, ADA, DOGE, SOL). En direct, a surtout gagné en pariant à la baisse pendant la chute du marché : un seul pari, trop court pour conclure.",
+          "reussite_pct": 25.0,
+          "reussite_definition": "Part des 8 cryptos qui font mieux que le hasard au test Monte Carlo de l'auteur (2 sur 8).",
           "source": "Résultats annoncés par l'auteur (Houssam), non recalculés par CosPhi",
           "statut": "non_valide",
           "resultats": {},
           "pire_baisse_pct": null,
-          "notes": "Robots crypto v2 « achat et vente » de Houssam (paquet ia_signaux 1.0.0). VENDRE = vente à découvert (contrats à terme, très risqués) : résultats fictifs, frais d'emprunt non modélisés. Modèle de recherche de Houssam, encore en test en argent fictif (verdicts annoncés en avril 2027). Résultats passés : aucune garantie.",
+          "notes": "Robots crypto v2 « achat et vente » de Houssam (paquet ia_signaux 1.1.0, robots inchangés depuis la 1.0.0). VENDRE = vente à découvert (contrats à terme, très risqués) : résultats fictifs, frais d'emprunt non modélisés. Modèle de recherche de Houssam, encore en test en argent fictif (verdicts annoncés en avril 2027). Résultats passés : aucune garantie.",
           "auteur": "Houssam"
         },
         "statut": "disponible",
@@ -321,12 +321,12 @@
         "mise_en_service": "2026-11-08",
         "suivi": {
           "mise_en_service": "2026-11-08",
-          "derniere_date": "2026-12-07",
-          "jours": 28,
+          "derniere_date": "2026-12-08",
+          "jours": 29,
           "capital_depart_usd": 1000.0,
-          "theorique_final_usd": 1385.39,
-          "gain_usd": 385.39,
-          "gain_pct": 38.54,
+          "theorique_final_usd": 1408.91,
+          "gain_usd": 408.91,
+          "gain_pct": 40.89,
           "plus_forte_baisse_usd": -163.12,
           "meilleur_jour_usd": 246.15,
           "pire_jour_usd": -121.85,
@@ -400,8 +400,8 @@
     "heure_decision_utc": "00:15",
     "suivi": {
       "mise_en_service": "2026-10-27",
-      "derniere_date": "2026-12-06",
-      "jours": 40,
+      "derniere_date": "2026-12-07",
+      "jours": 41,
       "capital_depart_usd": 1000.0,
       "theorique_final_usd": 979.93,
       "gain_usd": -20.07,
@@ -411,7 +411,7 @@
       "pire_jour_usd": -10.17,
       "reel_final_usd": 982.33,
       "gain_reel_usd": -17.67,
-      "reel_derniere_date": "2026-12-06"
+      "reel_derniere_date": "2026-12-07"
     },
     "options": [
       {
@@ -466,8 +466,8 @@
         "mise_en_service": "2026-10-27",
         "suivi": {
           "mise_en_service": "2026-10-27",
-          "derniere_date": "2026-12-06",
-          "jours": 40,
+          "derniere_date": "2026-12-07",
+          "jours": 41,
           "capital_depart_usd": 1000.0,
           "theorique_final_usd": 979.93,
           "gain_usd": -20.07,
@@ -477,7 +477,7 @@
           "pire_jour_usd": -10.17,
           "reel_final_usd": 982.33,
           "gain_reel_usd": -17.67,
-          "reel_derniere_date": "2026-12-06"
+          "reel_derniere_date": "2026-12-07"
         }
       }
     ]

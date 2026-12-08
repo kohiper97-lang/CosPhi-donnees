@@ -1,8 +1,8 @@
 {
   "classement_v4": {
     "mise_en_service": "2026-11-08",
-    "derniere_date": "2026-12-07",
-    "jours": 28,
+    "derniere_date": "2026-12-08",
+    "jours": 29,
     "capital_depart_usd": 1000.0,
     "theorique_final_usd": 1000.0,
     "gain_usd": 0.0,
@@ -14,8 +14,8 @@
   },
   "classement_v5": {
     "mise_en_service": "2026-11-08",
-    "derniere_date": "2026-12-07",
-    "jours": 28,
+    "derniere_date": "2026-12-08",
+    "jours": 29,
     "capital_depart_usd": 1000.0,
     "theorique_final_usd": 1000.0,
     "gain_usd": 0.0,
@@ -27,12 +27,12 @@
   },
   "crypto_v2_achat_seul": {
     "mise_en_service": "2026-11-08",
-    "derniere_date": "2026-12-07",
-    "jours": 28,
+    "derniere_date": "2026-12-08",
+    "jours": 29,
     "capital_depart_usd": 1000.0,
-    "theorique_final_usd": 1047.82,
-    "gain_usd": 47.82,
-    "gain_pct": 4.78,
+    "theorique_final_usd": 1045.96,
+    "gain_usd": 45.96,
+    "gain_pct": 4.6,
     "plus_forte_baisse_usd": -27.27,
     "meilleur_jour_usd": 49.15,
     "pire_jour_usd": -20.31,
@@ -40,12 +40,12 @@
   },
   "crypto_v2_achat_vente": {
     "mise_en_service": "2026-11-08",
-    "derniere_date": "2026-12-07",
-    "jours": 28,
+    "derniere_date": "2026-12-08",
+    "jours": 29,
     "capital_depart_usd": 1000.0,
-    "theorique_final_usd": 1385.39,
-    "gain_usd": 385.39,
-    "gain_pct": 38.54,
+    "theorique_final_usd": 1408.91,
+    "gain_usd": 408.91,
+    "gain_pct": 40.89,
     "plus_forte_baisse_usd": -163.12,
     "meilleur_jour_usd": 246.15,
     "pire_jour_usd": -121.85,
@@ -53,8 +53,8 @@
   },
   "regle_50j": {
     "mise_en_service": "2026-10-27",
-    "derniere_date": "2026-12-06",
-    "jours": 40,
+    "derniere_date": "2026-12-07",
+    "jours": 41,
     "capital_depart_usd": 1000.0,
     "theorique_final_usd": 979.93,
     "gain_usd": -20.07,
@@ -64,6 +64,6 @@
     "pire_jour_usd": -10.17,
     "reel_final_usd": 982.33,
     "gain_reel_usd": -17.67,
-    "reel_derniere_date": "2026-12-06"
+    "reel_derniere_date": "2026-12-07"
   }
 }
