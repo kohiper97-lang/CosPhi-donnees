@@ -9,7 +9,7 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-08"
+    "dernier_passage": "2026-12-09"
   },
   "classement_v5": {
     "cash_usd": 1000.0,
@@ -17,7 +17,7 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-08"
+    "dernier_passage": "2026-12-09"
   },
   "crypto_v2_achat_seul": {
     "cash_usd": 838.2521953346989,
@@ -30,43 +30,47 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-08"
+    "dernier_passage": "2026-12-09"
   },
   "crypto_v2_achat_vente": {
-    "cash_usd": 2635.6804513589354,
+    "cash_usd": 2725.759518211778,
     "positions": {
       "ADA": {
-        "quantite": -1370.1235098437514,
+        "quantite": -1302.8165152153751,
         "lieu": "simulateur"
       },
       "AVAX": {
-        "quantite": -30.499163394617423,
+        "quantite": -29.149572389697404,
         "lieu": "simulateur"
       },
       "LTC": {
-        "quantite": -4.928991147354364,
+        "quantite": -4.737514600783182,
         "lieu": "simulateur"
       },
       "SOL": {
-        "quantite": -2.9960531094355796,
+        "quantite": -2.7445385761019656,
         "lieu": "simulateur"
       },
       "ETH": {
-        "quantite": -0.12442123191626987,
+        "quantite": -0.11269576961343492,
         "lieu": "simulateur"
       },
       "XRP": {
-        "quantite": -224.34158819188494,
+        "quantite": -209.3726504363817,
         "lieu": "simulateur"
       },
       "DOGE": {
-        "quantite": -3664.681434399052,
+        "quantite": -3453.057754613395,
+        "lieu": "simulateur"
+      },
+      "DOT": {
+        "quantite": -317.3340785664265,
         "lieu": "simulateur"
       }
     },
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-08"
+    "dernier_passage": "2026-12-09"
   }
 }
