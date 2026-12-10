@@ -9,7 +9,7 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-09"
+    "dernier_passage": "2026-12-10"
   },
   "classement_v5": {
     "cash_usd": 1000.0,
@@ -17,30 +17,30 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-09"
+    "dernier_passage": "2026-12-10"
   },
   "crypto_v2_achat_seul": {
-    "cash_usd": 838.2521953346989,
+    "cash_usd": 831.7418332911019,
     "positions": {
       "XLM": {
-        "quantite": 1691.4378334849869,
+        "quantite": 1745.9318913564414,
         "lieu": "simulateur"
       }
     },
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-09"
+    "dernier_passage": "2026-12-10"
   },
   "crypto_v2_achat_vente": {
-    "cash_usd": 2725.759518211778,
+    "cash_usd": 2426.146817264808,
     "positions": {
       "ADA": {
-        "quantite": -1302.8165152153751,
+        "quantite": -1363.9103385622536,
         "lieu": "simulateur"
       },
       "AVAX": {
-        "quantite": -29.149572389697404,
+        "quantite": -30.404580425692235,
         "lieu": "simulateur"
       },
       "LTC": {
@@ -48,19 +48,19 @@
         "lieu": "simulateur"
       },
       "SOL": {
-        "quantite": -2.7445385761019656,
+        "quantite": -2.9297281593800557,
         "lieu": "simulateur"
       },
       "ETH": {
-        "quantite": -0.11269576961343492,
+        "quantite": 0.11810192221304511,
         "lieu": "simulateur"
       },
       "XRP": {
-        "quantite": -209.3726504363817,
+        "quantite": -218.129772951081,
         "lieu": "simulateur"
       },
       "DOGE": {
-        "quantite": -3453.057754613395,
+        "quantite": -3624.5760770302695,
         "lieu": "simulateur"
       },
       "DOT": {
@@ -71,6 +71,6 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-09"
+    "dernier_passage": "2026-12-10"
   }
 }

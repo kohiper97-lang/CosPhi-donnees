@@ -197,3 +197,10 @@ horodatage,modele,symbole,cote,quantite,prix,montant_usd,frais_usd,lieu,statut,i
 2026-12-09T18:05:39+00:00,crypto_v2_achat_vente,LTC,achat,0.191476547,35.97,6.8874,0.0214,simulateur,execute,sim-f700ab8b95ad
 2026-12-09T18:05:39+00:00,crypto_v2_achat_vente,SOL,achat,0.251514533,62.09,15.6165,0.0484,simulateur,execute,sim-a7138824de0b
 2026-12-09T18:05:39+00:00,crypto_v2_achat_vente,XRP,achat,14.968937756,0.8139,12.1832,0.0378,simulateur,execute,sim-50db74dbf039
+2026-12-10T19:56:34+00:00,crypto_v2_achat_seul,XLM,achat,54.494057871,0.1191,6.4902,0.0201,simulateur,execute,sim-5c2e3685128a
+2026-12-10T19:56:34+00:00,crypto_v2_achat_vente,ADA,vente,61.093823347,0.1274,7.7834,0.0241,simulateur,execute,sim-e1f85a7e4941
+2026-12-10T19:56:34+00:00,crypto_v2_achat_vente,AVAX,vente,1.255008036,5.715,7.1724,0.0222,simulateur,execute,sim-b416eb0d49a3
+2026-12-10T19:56:34+00:00,crypto_v2_achat_vente,DOGE,vente,171.518322417,0.04794,8.2226,0.0255,simulateur,execute,sim-4b403e17886c
+2026-12-10T19:56:34+00:00,crypto_v2_achat_vente,SOL,vente,0.185189583,59.31,10.9836,0.034,simulateur,execute,sim-a5686e3812cb
+2026-12-10T19:56:34+00:00,crypto_v2_achat_vente,XRP,vente,8.757122515,0.7966,6.9759,0.0216,simulateur,execute,sim-590ada5f03aa
+2026-12-10T19:56:34+00:00,crypto_v2_achat_vente,ETH,achat,0.230797692,1471.29,339.5703,1.0527,simulateur,execute,sim-98bb9c709dfd
