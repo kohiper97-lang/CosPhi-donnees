@@ -1,8 +1,8 @@
 {
   "classement_v4": {
     "mise_en_service": "2026-11-08",
-    "derniere_date": "2026-12-11",
-    "jours": 32,
+    "derniere_date": "2026-12-12",
+    "jours": 33,
     "capital_depart_usd": 1000.0,
     "theorique_final_usd": 1000.0,
     "gain_usd": 0.0,
@@ -14,8 +14,8 @@
   },
   "classement_v5": {
     "mise_en_service": "2026-11-08",
-    "derniere_date": "2026-12-11",
-    "jours": 32,
+    "derniere_date": "2026-12-12",
+    "jours": 33,
     "capital_depart_usd": 1000.0,
     "theorique_final_usd": 1000.0,
     "gain_usd": 0.0,
@@ -27,12 +27,12 @@
   },
   "crypto_v2_achat_seul": {
     "mise_en_service": "2026-11-08",
-    "derniere_date": "2026-12-11",
-    "jours": 32,
+    "derniere_date": "2026-12-12",
+    "jours": 33,
     "capital_depart_usd": 1000.0,
-    "theorique_final_usd": 1045.7,
-    "gain_usd": 45.7,
-    "gain_pct": 4.57,
+    "theorique_final_usd": 1048.63,
+    "gain_usd": 48.63,
+    "gain_pct": 4.86,
     "plus_forte_baisse_usd": -27.27,
     "meilleur_jour_usd": 49.15,
     "pire_jour_usd": -20.31,
@@ -40,12 +40,12 @@
   },
   "crypto_v2_achat_vente": {
     "mise_en_service": "2026-11-08",
-    "derniere_date": "2026-12-11",
-    "jours": 32,
+    "derniere_date": "2026-12-12",
+    "jours": 33,
     "capital_depart_usd": 1000.0,
-    "theorique_final_usd": 1393.19,
-    "gain_usd": 393.19,
-    "gain_pct": 39.32,
+    "theorique_final_usd": 1391.29,
+    "gain_usd": 391.29,
+    "gain_pct": 39.13,
     "plus_forte_baisse_usd": -186.02,
     "meilleur_jour_usd": 246.15,
     "pire_jour_usd": -121.85,
@@ -53,8 +53,8 @@
   },
   "regle_50j": {
     "mise_en_service": "2026-10-27",
-    "derniere_date": "2026-12-10",
-    "jours": 44,
+    "derniere_date": "2026-12-11",
+    "jours": 45,
     "capital_depart_usd": 1000.0,
     "theorique_final_usd": 979.93,
     "gain_usd": -20.07,
@@ -64,6 +64,6 @@
     "pire_jour_usd": -10.17,
     "reel_final_usd": 982.33,
     "gain_reel_usd": -17.67,
-    "reel_derniere_date": "2026-12-10"
+    "reel_derniere_date": "2026-12-11"
   }
 }
