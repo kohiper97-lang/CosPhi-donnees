@@ -9,7 +9,7 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-13"
+    "dernier_passage": "2026-12-14"
   },
   "classement_v5": {
     "cash_usd": 1000.0,
@@ -17,7 +17,7 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-13"
+    "dernier_passage": "2026-12-14"
   },
   "crypto_v2_achat_seul": {
     "cash_usd": 414.647632494996,
@@ -38,10 +38,10 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-13"
+    "dernier_passage": "2026-12-14"
   },
   "crypto_v2_achat_vente": {
-    "cash_usd": 868.7973336287617,
+    "cash_usd": 1038.837525284158,
     "positions": {
       "AVAX": {
         "quantite": -30.404580425692235,
@@ -70,11 +70,15 @@
       "DOGE": {
         "quantite": 3609.4154878541954,
         "lieu": "simulateur"
+      },
+      "ADA": {
+        "quantite": -1430.9476125603146,
+        "lieu": "simulateur"
       }
     },
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-13"
+    "dernier_passage": "2026-12-14"
   }
 }

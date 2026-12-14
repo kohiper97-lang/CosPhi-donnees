@@ -1,140 +1,140 @@
 {
   "classement_v4": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "poids": {},
-    "explication": "Données du 2026-12-12 ; le Bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %). Filtre Bitcoin négatif : tout reste en cash aujourd'hui.",
+    "explication": "Données du 2026-12-13 ; le Bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %). Filtre Bitcoin négatif : tout reste en cash aujourd'hui.",
     "raisons": {
-      "BTC": "Classée 7e sur 15 par l'IA (score +0,0513), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "ETH": "Classée 12e sur 15 par l'IA (score +0,0289), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "BNB": "Classée 8e sur 15 par l'IA (score +0,0513), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "XRP": "Classée 1re sur 15 par l'IA (score +0,0887), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "ADA": "Classée 2e sur 15 par l'IA (score +0,0684), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "DOGE": "Classée 11e sur 15 par l'IA (score +0,0303), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "SOL": "Classée 5e sur 15 par l'IA (score +0,0579), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "TRX": "Classée 4e sur 15 par l'IA (score +0,0623), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "LTC": "Classée 15e sur 15 par l'IA (score -0,0217), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "LINK": "Classée 6e sur 15 par l'IA (score +0,0559), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "DOT": "Classée 3e sur 15 par l'IA (score +0,0667), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "AVAX": "Classée 13e sur 15 par l'IA (score +0,0103), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "BCH": "Classée 14e sur 15 par l'IA (score -0,0212), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "XLM": "Classée 10e sur 15 par l'IA (score +0,0355), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "ATOM": "Classée 9e sur 15 par l'IA (score +0,0504), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
+      "BTC": "Classée 9e sur 15 par l'IA (score +0,0412), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "ETH": "Classée 10e sur 15 par l'IA (score +0,0383), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "BNB": "Classée 7e sur 15 par l'IA (score +0,0468), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "XRP": "Classée 8e sur 15 par l'IA (score +0,0428), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "ADA": "Classée 3e sur 15 par l'IA (score +0,0595), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "DOGE": "Classée 5e sur 15 par l'IA (score +0,0520), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "SOL": "Classée 1re sur 15 par l'IA (score +0,0626), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "TRX": "Classée 2e sur 15 par l'IA (score +0,0606), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "LTC": "Classée 15e sur 15 par l'IA (score -0,0231), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "LINK": "Classée 6e sur 15 par l'IA (score +0,0494), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "DOT": "Classée 11e sur 15 par l'IA (score +0,0303), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "AVAX": "Classée 12e sur 15 par l'IA (score +0,0143), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "BCH": "Classée 14e sur 15 par l'IA (score -0,0097), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "XLM": "Classée 13e sur 15 par l'IA (score +0,0088), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "ATOM": "Classée 4e sur 15 par l'IA (score +0,0527), mais le Bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
       "MATIC": "Pas de données récentes sur Binance : non classée aujourd'hui."
     },
     "execution": "simulateur",
     "details": {
       "classement": [
         {
-          "symbole": "XRP",
-          "score": 0.0887
-        },
-        {
-          "symbole": "ADA",
-          "score": 0.0684
-        },
-        {
-          "symbole": "DOT",
-          "score": 0.0667
+          "symbole": "SOL",
+          "score": 0.0626
         },
         {
           "symbole": "TRX",
-          "score": 0.0623
+          "score": 0.0606
         },
         {
-          "symbole": "SOL",
-          "score": 0.0579
-        },
-        {
-          "symbole": "LINK",
-          "score": 0.0559
-        },
-        {
-          "symbole": "BTC",
-          "score": 0.0513
-        },
-        {
-          "symbole": "BNB",
-          "score": 0.0513
+          "symbole": "ADA",
+          "score": 0.0595
         },
         {
           "symbole": "ATOM",
-          "score": 0.0504
-        },
-        {
-          "symbole": "XLM",
-          "score": 0.0355
+          "score": 0.0527
         },
         {
           "symbole": "DOGE",
-          "score": 0.0303
+          "score": 0.052
+        },
+        {
+          "symbole": "LINK",
+          "score": 0.0494
+        },
+        {
+          "symbole": "BNB",
+          "score": 0.0468
+        },
+        {
+          "symbole": "XRP",
+          "score": 0.0428
+        },
+        {
+          "symbole": "BTC",
+          "score": 0.0412
         },
         {
           "symbole": "ETH",
-          "score": 0.0289
+          "score": 0.0383
+        },
+        {
+          "symbole": "DOT",
+          "score": 0.0303
         },
         {
           "symbole": "AVAX",
-          "score": 0.0103
+          "score": 0.0143
+        },
+        {
+          "symbole": "XLM",
+          "score": 0.0088
         },
         {
           "symbole": "BCH",
-          "score": -0.0212
+          "score": -0.0097
         },
         {
           "symbole": "LTC",
-          "score": -0.0217
+          "score": -0.0231
         }
       ],
       "filtre_bitcoin_positif": false,
-      "btc_vs_moyenne_100j_pct": -35.16
+      "btc_vs_moyenne_100j_pct": -34.91
     },
     "valeur_usd": 1000.0,
     "mise_en_service": "2026-11-08"
   },
   "classement_v5": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "poids": {},
-    "explication": "Données du 2026-12-12 ; le Bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %). Filtre Bitcoin négatif : tout reste en cash aujourd'hui.",
+    "explication": "Données du 2026-12-13 ; le Bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %). Filtre Bitcoin négatif : tout reste en cash aujourd'hui.",
     "raisons": {
-      "BTC": "Le bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "ETH": "Le bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "BNB": "Le bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "XRP": "Le bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "ADA": "Le bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "DOGE": "Le bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "SOL": "Le bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "TRX": "Le bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "LTC": "Le bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "LINK": "Le bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "DOT": "Le bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "AVAX": "Le bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "BCH": "Le bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "XLM": "Le bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "ATOM": "Le bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash.",
-      "MATIC": "Le bitcoin est en dessous de sa moyenne des 100 jours (-35,2 %) : tout en cash."
+      "BTC": "Le bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "ETH": "Le bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "BNB": "Le bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "XRP": "Le bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "ADA": "Le bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "DOGE": "Le bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "SOL": "Le bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "TRX": "Le bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "LTC": "Le bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "LINK": "Le bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "DOT": "Le bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "AVAX": "Le bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "BCH": "Le bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "XLM": "Le bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "ATOM": "Le bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash.",
+      "MATIC": "Le bitcoin est en dessous de sa moyenne des 100 jours (-34,9 %) : tout en cash."
     },
     "execution": "simulateur",
     "details": {
       "portefeuille": {},
       "filtre_bitcoin_positif": false,
-      "btc_vs_moyenne_100j_pct": -35.16
+      "btc_vs_moyenne_100j_pct": -34.91
     },
     "valeur_usd": 1000.0,
     "mise_en_service": "2026-11-08"
   },
   "crypto_v2_achat_seul": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "poids": {
       "XRP": 0.2,
       "SOL": 0.2,
       "DOT": 0.2
     },
-    "explication": "Vote des robots sur la bougie du 2026-12-13 00:00 UTC. ACHETER : XRP, SOL, DOT ; DEHORS : XLM, AVAX. Chaque position vaut 1/5 du capital.",
+    "explication": "Vote des robots sur la bougie du 2026-12-14 00:00 UTC. ACHETER : XRP, SOL, DOT ; DEHORS : XLM, AVAX. Chaque position vaut 1/5 du capital.",
     "raisons": {
       "XRP": "Votes des 3 robots : dehors, acheter, acheter → ACHETER (inchangé depuis hier).",
       "XLM": "Votes des 3 robots : dehors, dehors, dehors → DEHORS (inchangé depuis hier).",
-      "SOL": "Votes des 3 robots : acheter, dehors, acheter → ACHETER (nouveau depuis hier).",
-      "DOT": "Votes des 3 robots : acheter, acheter, dehors → ACHETER (nouveau depuis hier).",
+      "SOL": "Votes des 3 robots : dehors, acheter, acheter → ACHETER (inchangé depuis hier).",
+      "DOT": "Votes des 3 robots : acheter, acheter, dehors → ACHETER (inchangé depuis hier).",
       "AVAX": "Votes des 3 robots : dehors, dehors, dehors → DEHORS (inchangé depuis hier)."
     },
     "execution": "simulateur",
@@ -148,7 +148,7 @@
             1,
             1
           ],
-          "prix": 0.7823
+          "prix": 0.7838
         },
         {
           "symbole": "XLM",
@@ -158,17 +158,17 @@
             0,
             0
           ],
-          "prix": 0.1237
+          "prix": 0.1229
         },
         {
           "symbole": "SOL",
           "signal": "ACHETER",
           "votes": [
-            1,
             0,
+            1,
             1
           ],
-          "prix": 57.56
+          "prix": 57.69
         },
         {
           "symbole": "DOT",
@@ -178,7 +178,7 @@
             1,
             0
           ],
-          "prix": 0.547
+          "prix": 0.568
         },
         {
           "symbole": "AVAX",
@@ -188,33 +188,34 @@
             0,
             0
           ],
-          "prix": 5.796
+          "prix": 5.73
         }
       ]
     },
-    "valeur_usd": 1049.5594,
+    "valeur_usd": 1030.1252,
     "mise_en_service": "2026-11-08"
   },
   "crypto_v2_achat_vente": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "poids": {
       "ETH": 0.125,
       "XRP": 0.125,
+      "ADA": -0.125,
       "DOGE": 0.125,
       "SOL": 0.125,
       "LTC": -0.125,
       "DOT": 0.125,
       "AVAX": -0.125
     },
-    "explication": "Vote des robots sur la bougie du 2026-12-13 00:00 UTC. ACHETER : ETH, XRP, DOGE, SOL, DOT ; VENDRE (pari à la baisse) : LTC, AVAX ; DEHORS : ADA. Chaque position vaut 1/8 du capital.",
+    "explication": "Vote des robots sur la bougie du 2026-12-14 00:00 UTC. ACHETER : ETH, XRP, DOGE, SOL, DOT ; VENDRE (pari à la baisse) : ADA, LTC, AVAX. Chaque position vaut 1/8 du capital.",
     "raisons": {
       "ETH": "Votes des 3 robots : vendre, acheter, acheter → ACHETER (inchangé depuis hier).",
       "XRP": "Votes des 3 robots : dehors, acheter, dehors → ACHETER (inchangé depuis hier).",
-      "ADA": "Votes des 3 robots : dehors, dehors, dehors → DEHORS (inchangé depuis hier).",
-      "DOGE": "Votes des 3 robots : dehors, acheter, acheter → ACHETER (nouveau depuis hier).",
+      "ADA": "Votes des 3 robots : vendre, vendre, vendre → VENDRE (pari à la baisse) (nouveau depuis hier). Pari à la baisse : gagne si le prix baisse (fictif, impossible au comptant).",
+      "DOGE": "Votes des 3 robots : acheter, acheter, acheter → ACHETER (inchangé depuis hier).",
       "SOL": "Votes des 3 robots : acheter, acheter, acheter → ACHETER (inchangé depuis hier).",
-      "LTC": "Votes des 3 robots : acheter, vendre, vendre → VENDRE (pari à la baisse) (inchangé depuis hier). Pari à la baisse : gagne si le prix baisse (fictif, impossible au comptant).",
-      "DOT": "Votes des 3 robots : acheter, acheter, acheter → ACHETER (nouveau depuis hier).",
+      "LTC": "Votes des 3 robots : vendre, vendre, vendre → VENDRE (pari à la baisse) (inchangé depuis hier). Pari à la baisse : gagne si le prix baisse (fictif, impossible au comptant).",
+      "DOT": "Votes des 3 robots : acheter, acheter, acheter → ACHETER (inchangé depuis hier).",
       "AVAX": "Votes des 3 robots : vendre, vendre, vendre → VENDRE (pari à la baisse) (inchangé depuis hier). Pari à la baisse : gagne si le prix baisse (fictif, impossible au comptant)."
     },
     "execution": "simulateur",
@@ -228,11 +229,11 @@
             1,
             1
           ],
-          "prix": 1471.09,
+          "prix": 1471.73,
           "selon_position": {
             "1": 1,
             "0": 1,
-            "-1": 1
+            "-1": -1
           }
         },
         {
@@ -243,25 +244,25 @@
             1,
             0
           ],
-          "prix": 0.7823,
+          "prix": 0.7838,
           "selon_position": {
             "1": 1,
-            "0": 0,
+            "0": -1,
             "-1": -1
           }
         },
         {
           "symbole": "ADA",
-          "signal": "DEHORS",
+          "signal": "VENDRE",
           "votes": [
-            0,
-            0,
-            0
+            -1,
+            -1,
+            -1
           ],
-          "prix": 0.1236,
+          "prix": 0.1251,
           "selon_position": {
-            "1": 1,
-            "0": 0,
+            "1": 0,
+            "0": -1,
             "-1": -1
           }
         },
@@ -269,15 +270,15 @@
           "symbole": "DOGE",
           "signal": "ACHETER",
           "votes": [
-            0,
+            1,
             1,
             1
           ],
-          "prix": 0.04798,
+          "prix": 0.04813,
           "selon_position": {
             "1": 1,
             "0": 1,
-            "-1": 1
+            "-1": -1
           }
         },
         {
@@ -288,22 +289,22 @@
             1,
             1
           ],
-          "prix": 57.56,
+          "prix": 57.69,
           "selon_position": {
             "1": 1,
             "0": 1,
-            "-1": 1
+            "-1": -1
           }
         },
         {
           "symbole": "LTC",
           "signal": "VENDRE",
           "votes": [
-            1,
+            -1,
             -1,
             -1
           ],
-          "prix": 39.85,
+          "prix": 40.04,
           "selon_position": {
             "1": 1,
             "0": 1,
@@ -318,7 +319,7 @@
             1,
             1
           ],
-          "prix": 0.547,
+          "prix": 0.568,
           "selon_position": {
             "1": 1,
             "0": 1,
@@ -333,7 +334,7 @@
             -1,
             -1
           ],
-          "prix": 5.796,
+          "prix": 5.73,
           "selon_position": {
             "1": -1,
             "0": -1,
@@ -342,28 +343,28 @@
         }
       ]
     },
-    "valeur_usd": 1385.536,
+    "valeur_usd": 1364.0229,
     "mise_en_service": "2026-11-08"
   },
   "regle_50j": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "poids": {},
-    "explication": "0 crypto(s) sur 14 au-dessus de leur moyenne 50 jours, soit 0 % du capital investi.\nBTC : clôture 47 625 $, moyenne 50 j 65 084 $ (-26,8 %) : en dessous → en cash\nETH : clôture 1 458 $, moyenne 50 j 1 876 $ (-22,3 %) : en dessous → en cash\nBNB : clôture 449,78 $, moyenne 50 j 600,52 $ (-25,1 %) : en dessous → en cash\nSOL : clôture 57,11 $, moyenne 50 j 77,94 $ (-26,7 %) : en dessous → en cash\nXRP : clôture 0,7776 $, moyenne 50 j 1,02 $ (-23,8 %) : en dessous → en cash\nADA : clôture 0,1235 $, moyenne 50 j 0,1611 $ (-23,4 %) : en dessous → en cash\nDOGE : clôture 0,0476 $, moyenne 50 j 0,0623 $ (-23,7 %) : en dessous → en cash\nLINK : clôture 7,13 $, moyenne 50 j 9,54 $ (-25,3 %) : en dessous → en cash\nAVAX : clôture 5,72 $, moyenne 50 j 7,29 $ (-21,5 %) : en dessous → en cash\nLTC : clôture 39,84 $, moyenne 50 j 46,21 $ (-13,8 %) : en dessous → en cash\nDOT : clôture 0,5390 $, moyenne 50 j 0,7562 $ (-28,7 %) : en dessous → en cash\nTRX : clôture 0,2728 $, moyenne 50 j 0,3041 $ (-10,3 %) : en dessous → en cash\nBCH : clôture 185,90 $, moyenne 50 j 226,50 $ (-17,9 %) : en dessous → en cash\nXLM : clôture 0,1231 $, moyenne 50 j 0,1401 $ (-12,2 %) : en dessous → en cash",
+    "explication": "0 crypto(s) sur 14 au-dessus de leur moyenne 50 jours, soit 0 % du capital investi.\nBTC : clôture 47 601 $, moyenne 50 j 64 418 $ (-26,1 %) : en dessous → en cash\nETH : clôture 1 470 $, moyenne 50 j 1 858 $ (-20,9 %) : en dessous → en cash\nBNB : clôture 449,19 $, moyenne 50 j 594,71 $ (-24,5 %) : en dessous → en cash\nSOL : clôture 57,47 $, moyenne 50 j 77,04 $ (-25,4 %) : en dessous → en cash\nXRP : clôture 0,7858 $, moyenne 50 j 1,01 $ (-22,3 %) : en dessous → en cash\nADA : clôture 0,1237 $, moyenne 50 j 0,1594 $ (-22,4 %) : en dessous → en cash\nDOGE : clôture 0,0479 $, moyenne 50 j 0,0617 $ (-22,4 %) : en dessous → en cash\nLINK : clôture 7,21 $, moyenne 50 j 9,45 $ (-23,7 %) : en dessous → en cash\nAVAX : clôture 5,75 $, moyenne 50 j 7,22 $ (-20,4 %) : en dessous → en cash\nLTC : clôture 40,04 $, moyenne 50 j 45,87 $ (-12,7 %) : en dessous → en cash\nDOT : clôture 0,5560 $, moyenne 50 j 0,7464 $ (-25,5 %) : en dessous → en cash\nTRX : clôture 0,2765 $, moyenne 50 j 0,3031 $ (-8,8 %) : en dessous → en cash\nBCH : clôture 186,60 $, moyenne 50 j 224,68 $ (-16,9 %) : en dessous → en cash\nXLM : clôture 0,1234 $, moyenne 50 j 0,1392 $ (-11,3 %) : en dessous → en cash",
     "raisons": {
-      "BTC": "Prix -26,8 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
-      "ETH": "Prix -22,3 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
-      "BNB": "Prix -25,1 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
-      "SOL": "Prix -26,7 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
-      "XRP": "Prix -23,8 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
-      "ADA": "Prix -23,4 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
-      "DOGE": "Prix -23,7 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
-      "LINK": "Prix -25,3 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
-      "AVAX": "Prix -21,5 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
-      "LTC": "Prix -13,8 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
-      "DOT": "Prix -28,7 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
-      "TRX": "Prix -10,3 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
-      "BCH": "Prix -17,9 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
-      "XLM": "Prix -12,2 % sous sa moyenne 50 jours : tendance baissière, on reste en cash."
+      "BTC": "Prix -26,1 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
+      "ETH": "Prix -20,9 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
+      "BNB": "Prix -24,5 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
+      "SOL": "Prix -25,4 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
+      "XRP": "Prix -22,3 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
+      "ADA": "Prix -22,4 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
+      "DOGE": "Prix -22,4 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
+      "LINK": "Prix -23,7 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
+      "AVAX": "Prix -20,4 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
+      "LTC": "Prix -12,7 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
+      "DOT": "Prix -25,5 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
+      "TRX": "Prix -8,8 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
+      "BCH": "Prix -16,9 % sous sa moyenne 50 jours : tendance baissière, on reste en cash.",
+      "XLM": "Prix -11,3 % sous sa moyenne 50 jours : tendance baissière, on reste en cash."
     },
     "execution": "alpaca",
     "valeur_usd": 982.3338
