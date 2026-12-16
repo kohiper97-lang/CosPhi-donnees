@@ -9,7 +9,7 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-14"
+    "dernier_passage": "2026-12-16"
   },
   "classement_v5": {
     "cash_usd": 1000.0,
@@ -17,15 +17,11 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-14"
+    "dernier_passage": "2026-12-16"
   },
   "crypto_v2_achat_seul": {
-    "cash_usd": 414.647632494996,
+    "cash_usd": 615.5715656546477,
     "positions": {
-      "XRP": {
-        "quantite": 271.7755316016486,
-        "lieu": "simulateur"
-      },
       "DOT": {
         "quantite": 380.7472730445443,
         "lieu": "simulateur"
@@ -38,17 +34,17 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-14"
+    "dernier_passage": "2026-12-16"
   },
   "crypto_v2_achat_vente": {
-    "cash_usd": 1038.837525284158,
+    "cash_usd": 1016.3498641798409,
     "positions": {
       "AVAX": {
         "quantite": -30.404580425692235,
         "lieu": "simulateur"
       },
       "LTC": {
-        "quantite": -4.369737479528976,
+        "quantite": -4.130562295182065,
         "lieu": "simulateur"
       },
       "ETH": {
@@ -56,7 +52,7 @@
         "lieu": "simulateur"
       },
       "XRP": {
-        "quantite": 219.6280177789937,
+        "quantite": 226.63508601801266,
         "lieu": "simulateur"
       },
       "DOT": {
@@ -68,7 +64,7 @@
         "lieu": "simulateur"
       },
       "DOGE": {
-        "quantite": 3609.4154878541954,
+        "quantite": 3777.7608404351136,
         "lieu": "simulateur"
       },
       "ADA": {
@@ -79,6 +75,6 @@
     "type": "simulateur_interne",
     "mise_en_service": "2026-11-08",
     "capital_depart_usd": 1000.0,
-    "dernier_passage": "2026-12-14"
+    "dernier_passage": "2026-12-16"
   }
 }
