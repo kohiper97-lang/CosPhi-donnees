@@ -124,16 +124,13 @@
   },
   "crypto_v2_achat_seul": {
     "date": "2026-12-15",
-    "poids": {
-      "SOL": 0.2,
-      "DOT": 0.2
-    },
-    "explication": "Vote des robots sur la bougie du 2026-12-15 00:00 UTC. ACHETER : SOL, DOT ; DEHORS : XRP, XLM, AVAX. Chaque position vaut 1/5 du capital.",
+    "poids": {},
+    "explication": "Vote des robots sur la bougie du 2026-12-16 00:00 UTC. DEHORS : XRP, XLM, SOL, DOT, AVAX. Chaque position vaut 1/5 du capital.",
     "raisons": {
-      "XRP": "Votes des 3 robots : dehors, dehors, dehors → DEHORS (nouveau depuis hier).",
+      "XRP": "Votes des 3 robots : dehors, dehors, dehors → DEHORS (inchangé depuis hier).",
       "XLM": "Votes des 3 robots : dehors, dehors, dehors → DEHORS (inchangé depuis hier).",
-      "SOL": "Votes des 3 robots : dehors, acheter, acheter → ACHETER (inchangé depuis hier).",
-      "DOT": "Votes des 3 robots : acheter, acheter, dehors → ACHETER (inchangé depuis hier).",
+      "SOL": "Votes des 3 robots : dehors, dehors, dehors → DEHORS (nouveau depuis hier).",
+      "DOT": "Votes des 3 robots : dehors, dehors, dehors → DEHORS (nouveau depuis hier).",
       "AVAX": "Votes des 3 robots : dehors, dehors, dehors → DEHORS (inchangé depuis hier)."
     },
     "execution": "simulateur",
@@ -147,7 +144,7 @@
             0,
             0
           ],
-          "prix": 0.7425
+          "prix": 0.745
         },
         {
           "symbole": "XLM",
@@ -157,27 +154,27 @@
             0,
             0
           ],
-          "prix": 0.1183
+          "prix": 0.1168
         },
         {
           "symbole": "SOL",
-          "signal": "ACHETER",
+          "signal": "DEHORS",
           "votes": [
             0,
-            1,
-            1
+            0,
+            0
           ],
-          "prix": 55.29
+          "prix": 55.83
         },
         {
           "symbole": "DOT",
-          "signal": "ACHETER",
+          "signal": "DEHORS",
           "votes": [
-            1,
-            1,
+            0,
+            0,
             0
           ],
-          "prix": 0.54
+          "prix": 0.547
         },
         {
           "symbole": "AVAX",
@@ -187,34 +184,33 @@
             0,
             0
           ],
-          "prix": 5.521
+          "prix": 5.586
         }
       ]
     },
-    "valeur_usd": 1021.2967,
+    "valeur_usd": 1012.9803,
     "mise_en_service": "2026-11-08"
   },
   "crypto_v2_achat_vente": {
     "date": "2026-12-15",
     "poids": {
       "ETH": 0.125,
-      "XRP": 0.125,
       "ADA": -0.125,
       "DOGE": 0.125,
-      "SOL": 0.125,
+      "SOL": -0.125,
       "LTC": -0.125,
-      "DOT": 0.125,
+      "DOT": -0.125,
       "AVAX": -0.125
     },
-    "explication": "Vote des robots sur la bougie du 2026-12-15 00:00 UTC. ACHETER : ETH, XRP, DOGE, SOL, DOT ; VENDRE (pari à la baisse) : ADA, LTC, AVAX. Chaque position vaut 1/8 du capital.",
+    "explication": "Vote des robots sur la bougie du 2026-12-16 00:00 UTC. ACHETER : ETH, DOGE ; VENDRE (pari à la baisse) : ADA, SOL, LTC, DOT, AVAX ; DEHORS : XRP. Chaque position vaut 1/8 du capital.",
     "raisons": {
-      "ETH": "Votes des 3 robots : acheter, acheter, vendre → ACHETER (inchangé depuis hier).",
-      "XRP": "Votes des 3 robots : dehors, acheter, acheter → ACHETER (inchangé depuis hier).",
+      "ETH": "Votes des 3 robots : acheter, acheter, acheter → ACHETER (inchangé depuis hier).",
+      "XRP": "Votes des 3 robots : dehors, acheter, vendre → DEHORS (nouveau depuis hier).",
       "ADA": "Votes des 3 robots : vendre, vendre, vendre → VENDRE (pari à la baisse) (inchangé depuis hier). Pari à la baisse : gagne si le prix baisse (fictif, impossible au comptant).",
       "DOGE": "Votes des 3 robots : acheter, dehors, acheter → ACHETER (inchangé depuis hier).",
-      "SOL": "Votes des 3 robots : acheter, acheter, acheter → ACHETER (inchangé depuis hier).",
+      "SOL": "Votes des 3 robots : vendre, vendre, dehors → VENDRE (pari à la baisse) (nouveau depuis hier). Pari à la baisse : gagne si le prix baisse (fictif, impossible au comptant).",
       "LTC": "Votes des 3 robots : vendre, vendre, vendre → VENDRE (pari à la baisse) (inchangé depuis hier). Pari à la baisse : gagne si le prix baisse (fictif, impossible au comptant).",
-      "DOT": "Votes des 3 robots : acheter, acheter, acheter → ACHETER (inchangé depuis hier).",
+      "DOT": "Votes des 3 robots : vendre, vendre, acheter → VENDRE (pari à la baisse) (nouveau depuis hier). Pari à la baisse : gagne si le prix baisse (fictif, impossible au comptant).",
       "AVAX": "Votes des 3 robots : vendre, vendre, vendre → VENDRE (pari à la baisse) (inchangé depuis hier). Pari à la baisse : gagne si le prix baisse (fictif, impossible au comptant)."
     },
     "execution": "simulateur",
@@ -226,9 +222,9 @@
           "votes": [
             1,
             1,
-            -1
+            1
           ],
-          "prix": 1381.12,
+          "prix": 1402.92,
           "selon_position": {
             "1": 1,
             "0": -1,
@@ -237,15 +233,15 @@
         },
         {
           "symbole": "XRP",
-          "signal": "ACHETER",
+          "signal": "DEHORS",
           "votes": [
             0,
             1,
-            1
+            -1
           ],
-          "prix": 0.7425,
+          "prix": 0.745,
           "selon_position": {
-            "1": 1,
+            "1": 0,
             "0": -1,
             "-1": -1
           }
@@ -258,9 +254,9 @@
             -1,
             -1
           ],
-          "prix": 0.118,
+          "prix": 0.1219,
           "selon_position": {
-            "1": 1,
+            "1": 0,
             "0": -1,
             "-1": -1
           }
@@ -273,7 +269,7 @@
             0,
             1
           ],
-          "prix": 0.04559,
+          "prix": 0.04488,
           "selon_position": {
             "1": 1,
             "0": 0,
@@ -282,15 +278,15 @@
         },
         {
           "symbole": "SOL",
-          "signal": "ACHETER",
+          "signal": "VENDRE",
           "votes": [
-            1,
-            1,
-            1
+            -1,
+            -1,
+            0
           ],
-          "prix": 55.29,
+          "prix": 55.83,
           "selon_position": {
-            "1": 1,
+            "1": -1,
             "0": -1,
             "-1": -1
           }
@@ -303,7 +299,7 @@
             -1,
             -1
           ],
-          "prix": 39.53,
+          "prix": 41.88,
           "selon_position": {
             "1": 1,
             "0": -1,
@@ -312,17 +308,17 @@
         },
         {
           "symbole": "DOT",
-          "signal": "ACHETER",
+          "signal": "VENDRE",
           "votes": [
-            1,
-            1,
+            -1,
+            -1,
             1
           ],
-          "prix": 0.54,
+          "prix": 0.547,
           "selon_position": {
-            "1": 1,
-            "0": 1,
-            "-1": 1
+            "1": -1,
+            "0": -1,
+            "-1": -1
           }
         },
         {
@@ -333,7 +329,7 @@
             -1,
             -1
           ],
-          "prix": 5.521,
+          "prix": 5.586,
           "selon_position": {
             "1": -1,
             "0": -1,
@@ -342,7 +338,7 @@
         }
       ]
     },
-    "valeur_usd": 1344.5111,
+    "valeur_usd": 1323.0631,
     "mise_en_service": "2026-11-08"
   },
   "regle_50j": {
