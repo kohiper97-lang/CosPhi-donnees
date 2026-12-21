@@ -1,8 +1,8 @@
 {
   "classement_v4": {
     "mise_en_service": "2026-11-08",
-    "derniere_date": "2026-12-17",
-    "jours": 37,
+    "derniere_date": "2026-12-21",
+    "jours": 38,
     "capital_depart_usd": 1000.0,
     "theorique_final_usd": 1000.0,
     "gain_usd": 0.0,
@@ -14,8 +14,8 @@
   },
   "classement_v5": {
     "mise_en_service": "2026-11-08",
-    "derniere_date": "2026-12-17",
-    "jours": 37,
+    "derniere_date": "2026-12-21",
+    "jours": 38,
     "capital_depart_usd": 1000.0,
     "theorique_final_usd": 1000.0,
     "gain_usd": 0.0,
@@ -27,8 +27,8 @@
   },
   "crypto_v2_achat_seul": {
     "mise_en_service": "2026-11-08",
-    "derniere_date": "2026-12-17",
-    "jours": 37,
+    "derniere_date": "2026-12-21",
+    "jours": 38,
     "capital_depart_usd": 1000.0,
     "theorique_final_usd": 1034.46,
     "gain_usd": 34.46,
@@ -40,12 +40,12 @@
   },
   "crypto_v2_achat_vente": {
     "mise_en_service": "2026-11-08",
-    "derniere_date": "2026-12-17",
-    "jours": 37,
+    "derniere_date": "2026-12-21",
+    "jours": 38,
     "capital_depart_usd": 1000.0,
-    "theorique_final_usd": 1345.35,
-    "gain_usd": 345.35,
-    "gain_pct": 34.53,
+    "theorique_final_usd": 1362.11,
+    "gain_usd": 362.11,
+    "gain_pct": 36.21,
     "plus_forte_baisse_usd": -225.45,
     "meilleur_jour_usd": 246.15,
     "pire_jour_usd": -121.85,
@@ -53,8 +53,8 @@
   },
   "regle_50j": {
     "mise_en_service": "2026-10-27",
-    "derniere_date": "2026-12-16",
-    "jours": 50,
+    "derniere_date": "2026-12-20",
+    "jours": 54,
     "capital_depart_usd": 1000.0,
     "theorique_final_usd": 979.93,
     "gain_usd": -20.07,
@@ -64,6 +64,6 @@
     "pire_jour_usd": -10.17,
     "reel_final_usd": 982.33,
     "gain_reel_usd": -17.67,
-    "reel_derniere_date": "2026-12-16"
+    "reel_derniere_date": "2026-12-20"
   }
 }
