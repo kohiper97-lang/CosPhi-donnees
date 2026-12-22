@@ -1,5 +1,5 @@
 {
-  "horodatage": "2026-12-21T12:06:50+00:00",
-  "statut": "ok",
-  "message": "signaux : exécution : 5 modèle(s), bougie du 2026-12-20 | exécution : ordres paper : 1 modèle(s) Alpaca, bougie du 2026-12-20"
+  "horodatage": "2026-12-22T11:53:21+00:00",
+  "statut": "erreur",
+  "message": "exécution : parts du jour absentes (étape signaux en échec ?)"
 }
